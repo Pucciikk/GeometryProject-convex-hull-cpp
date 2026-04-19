@@ -1,0 +1,7 @@
+convex_hull
+*.o
+*.out
+*.exe
+.DS_Store
+.vscode/
+.idea/
